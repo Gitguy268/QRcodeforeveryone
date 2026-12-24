@@ -5,6 +5,8 @@
 Generate **free, non-expiring QR codes** directly in your browser.  
 **Live Demo:** [qrcodeforeveryone.vercel.app](https://qrcodeforeveryone.vercel.app)
 
+![The QR code page with a code for a web address](docs/screenshot.jpg)
+
 ## ✨ Features
 
 - **100% Free & Non-expiring:** QR codes are generated client-side and never expire.
@@ -62,11 +64,8 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 3. **Clearer Instructions:** Expanded the **Development** section to explain *how* to run it locally after cloning (e.g., just opening `index.html` or using a simple local server like `npx serve` or Python's `http.server`).
 4. **Professional Polish:** Rephrased some sentences in the "Features" and "How it works" sections to sound more engaging (e.g., highlighting "Privacy First"). Added a standard "Contributing" section at the bottom.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/QRcodeforeveryone](https://gitguy268.github.io/QRcodeforeveryone/) · [qrcodeforeveryone.vercel.app](https://qrcodeforeveryone.vercel.app)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -77,5 +76,4 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
